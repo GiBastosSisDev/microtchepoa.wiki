@@ -14,5 +14,3 @@ Passos:
 7-Em Version Control, você faz o passo 6.
 
 
-
-Atualizando...
