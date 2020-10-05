@@ -2,7 +2,7 @@ Estudando C, me surgiu algumas dúvidas.
 Quando usar as funções de output %i% ou %d%.
 Identifiquei na web uma resposta que esclareceu a dúvida e foi possível entender e compilar o programa com código de teste qualquer para testar também as funções printf e scanf e chamei meu programa de "mario". Não tem relação com nenhum outro conteúdo (é um auto aprendizado espontâneo, mas pode servir de orientação para outras pessoas que estão estudando  C também).
 
-![marioimagem](https://user-images.githubusercontent.com/72111774/95033182-a39f0900-0693-11eb-975d-03bc5b159afc.png)
+
 
 
 
