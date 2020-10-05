@@ -9,3 +9,4 @@ Atenciosamente,
 GiBastos
 Discord da Microtchepoa Comunidade https://discord.gg/taZubq
 
+![Discord comunidade](https://user-images.githubusercontent.com/72111774/95034440-422d6900-0698-11eb-89d8-aeff4f748f1e.png)
