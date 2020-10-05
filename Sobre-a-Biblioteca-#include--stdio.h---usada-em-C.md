@@ -1,6 +1,6 @@
 Fonte/créditos: https://www.ime.usp.br/~pf/algoritmos/apend/stdio.h.html
 
-# **Resposta sensata que encontrei na web.**
+## # **Resposta sensata que encontrei na web.**
 Amostra simplificada da interface da biblioteca stdio
 Esta biblioteca contém várias funções de entrada e saída.  Quase todos os programas C usam essa biblioteca.
 
