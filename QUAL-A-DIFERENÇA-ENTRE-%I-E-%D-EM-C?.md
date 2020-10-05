@@ -1,6 +1,6 @@
 Estudando C, me surgiu algumas dúvidas.
 
-
+![https://github.com/GiBastosSisDev/microtchepoa/issues/1#issue-714454665](imagemmario)
 
 
 
