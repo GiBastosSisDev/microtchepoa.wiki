@@ -7,7 +7,7 @@ Identifiquei na web uma resposta que esclareceu a dúvida e foi possível entend
 
 
 
-
+Abaixo a orientação mais sensata que encontrei na web.
 Fonte/créditos deste conteúdo:https://dealunoparaaluno.wordpress.com/2013/04/23/qual-a-diferenca-entre-i-e-d-em-c/
 
 
