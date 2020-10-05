@@ -1,4 +1,4 @@
-Welcome to the microtchepoa wiki!
+Welcome to the Microtchepoa Comunidade wiki!
 
 Olá, tudo bem!
 
